@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Stripe Dark Mode",
+  "version": "1.0",
+  "description": "Adds dark mode to Stripe dashboard",
+  "icons": {
+    "16": "images/favicon-16x16.png",
+    "48": "images/favicon-32x32.png",
+    "128": "images/favicon-96x96.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://dashboard.stripe.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
